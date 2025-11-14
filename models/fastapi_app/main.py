@@ -51,3 +51,9 @@ except Exception as e:
         return {"error": "ML models failed to load", "detail": str(e)}
     
     app.include_router(fallback_router, prefix="/v1")
+    
+    
+@app.get("/")
+def home():
+    return {"status": "OK", "message": "FastAPI Model is running!"}
+
