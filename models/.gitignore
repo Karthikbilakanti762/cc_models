@@ -1,0 +1,16 @@
+fastapi_app/.venv/ 
+__pycache__/ 
+*.pkl 
+*.pt 
+*.h5 
+fastapi_app/.venv/ 
+__pycache__/ 
+*.pkl 
+*.pt 
+*.h5 
+fastapi_app/.venv/ 
+__pycache__/ 
+*.pkl 
+*.pt 
+*.h5 
+*.dll 
